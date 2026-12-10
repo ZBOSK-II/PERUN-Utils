@@ -13,7 +13,8 @@ class ArchiveOptions:
             "extract_archive": True,
             "archive_entry_path": self.archive_entry_path,
         }
+
         if self.archive_password is not None:
             data["archive_password"] = self.archive_password
 
-        return {"archive_options": json.dumps(data)}
+        return data
